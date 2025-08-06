@@ -1,0 +1,36 @@
+{
+  "name": "chayunyouyang",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@vueuse/core": "^13.0.0",
+    "animejs": "^3.2.2",
+    "ant-design-vue": "^4.0.0-rc.6",
+    "echarts": "^5.6.0",
+    "element-plus": "^2.9.6",
+    "gsap": "^3.12.7",
+    "swiper": "^11.2.5",
+    "vue": "^3.5.13",
+    "vue-carousel-3d": "^1.0.1",
+    "vue-echarts": "^7.0.3",
+    "vue-router": "^4.5.0",
+    "vue-web-component-wrapper": "^1.7.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "eslint": "^9.22.0",
+    "eslint-config-prettier": "^10.1.1",
+    "eslint-plugin-prettier": "^5.2.3",
+    "eslint-plugin-vue": "^10.0.0",
+    "prettier": "^3.5.3",
+    "sass-embedded": "^1.86.0",
+    "vite": "^6.2.0"
+  }
+}
